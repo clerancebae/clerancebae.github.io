@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AquaVision: a vision-training game for children</title>
+<meta name="description" content="A vision-training game for children with amblyopia, played with red/cyan glasses, that keeps all data on the device.">
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="../img/logo.svg" alt="">AquaVision</a>
+<nav aria-label="How it works"><a href="index.html#how" class="hide-sm">How it works</a><a href="clinicians.html" class="">Clinicians</a><a href="references.html" class="hide-sm">References</a><a href="privacy.html" class="hide-sm">Privacy</a><a href="../index.html" class="" lang="tr">Türkçe</a></nav>
+</div></header>
+<main id="main">
+
+<div class="hero"><div class="wrap">
+<div>
+<h1 class="ana" aria-label="Two eyes, one game."><span class="l" aria-hidden="true">Two eyes, one game.</span><span class="r" aria-hidden="true">Two eyes, one game.</span></h1>
+<p class="lede">AquaVision is a vision-training game for children with amblyopia (lazy eye), played with red/cyan glasses. Each eye sees its own layer of the screen, so the child uses both eyes together while playing.</p>
+<p class="status">In development. Not a medical device, and no substitute for your eye doctor&#x27;s advice.</p>
+<div class="actions">
+<a class="btn primary" href="clinicians.html">Summary for clinicians</a>
+<a class="btn ghost" href="#how">See how it works</a>
+</div>
+</div>
+<figure class="tablet"><img src="../img/en/00-world-map.jpg" alt="The ocean map: the child picks an island, Finn says what to do." width="827" height="1200">
+<figcaption>The ocean map: the child picks an island, Finn says what to do.</figcaption></figure>
+</div></div>
+
+<section id="how"><div class="wrap">
+<h2>How it works</h2>
+<p class="intro">The app runs on a tablet or phone with cardboard red/cyan glasses. No internet connection or account needed.</p>
+<ol class="steps"><li><h3>Glasses on</h3><p>Each sitting starts with a quick check: the app notices if the glasses are on backwards or one eye is covered.</p></li><li><h3>Each eye sees its own picture</h3><p>The important part of the game goes to the weaker eye. The stronger eye sees a fainter picture, so both eyes take part.</p></li><li><h3>Contrast balances step by step</h3><p>As the child improves, the stronger eye&#x27;s picture gets clearer. Your eye doctor can lock this setting.</p></li><li><h3>You see the results together</h3><p>The parent screen shows real playing time and progress in plain words; there is a detailed report for the doctor.</p></li></ol>
+</div></section>
+
+<section id="eyes" class="eyes-sec"><div class="wrap eyes" data-view="both">
+<div>
+<h2>What does each eye see?</h2>
+<p>The eye behind the red lens sees only the red fish; the eye behind the blue lens sees only the teal fish. The grey frame is visible to both eyes and helps the two pictures fuse. Playing the game takes both eyes.</p>
+<div class="seg" role="group" aria-label="What does each eye see?">
+<button type="button" data-v="both" aria-pressed="true">Both eyes</button>
+<button type="button" data-v="red" aria-pressed="false"><i class="dot red"></i>Through the red lens</button>
+<button type="button" data-v="cyan" aria-pressed="false"><i class="dot cyan"></i>Through the blue lens</button>
+</div>
+<p class="note">An on-screen simulation; through real glasses the picture may look darker.</p>
+</div>
+<figure class="eyeview"><img src="../img/en/eyes.png" alt="A moment from Fish Escape: red and teal fish" width="900" height="900"></figure>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+<filter id="lens-red" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
+<filter id="lens-cyan" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0"/></filter>
+</svg>
+<script>
+document.querySelectorAll('.eyes .seg button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var root = b.closest('.eyes');
+    root.dataset.view = b.dataset.v;
+    root.querySelectorAll('.seg button').forEach(function (o) { o.setAttribute('aria-pressed', o === b); });
+  });
+});
+</script>
+</div></section>
+
+<section id="games"><div class="wrap">
+<h2>Four short games</h2>
+<p class="intro">Each game takes a few minutes and gets harder with the child&#x27;s level. When the daily goal is reached, Finn calls a break.</p>
+<div class="games"><figure><img src="../img/en/02-fish-escape.jpg" alt="Fish Escape" loading="lazy" width="900" height="900"><figcaption><h3>Fish Escape</h3><p>Dodge the hungry fish and grab the pearls. Following moving objects with both eyes.</p></figcaption></figure><figure><img src="../img/en/03-star-catcher.jpg" alt="Star Catcher" loading="lazy" width="900" height="900"><figcaption><h3>Star Catcher</h3><p>Catch the falling stars. Eye-hand coordination and small details.</p></figcaption></figure><figure><img src="../img/en/04-depth-finder.jpg" alt="Depth Finder" loading="lazy" width="900" height="900"><figcaption><h3>Depth Finder</h3><p>Find the shape that pops out. 3D depth vision.</p></figcaption></figure><figure><img src="../img/en/05-cinema.jpg" alt="Cinema" loading="lazy" width="900" height="900"><figcaption><h3>Cinema</h3><p>Watch a short film with the glasses; tap the starfish when it appears.</p></figcaption></figure></div>
+</div></section>
+
+<section><div class="wrap split">
+<div>
+<h2>For parents</h2>
+<ul><li>No ads, no purchases, no account.</li><li>The parent area is behind a lock; children can&#x27;t reach the settings.</li><li>You set the daily goal and the breaks.</li><li>The app counts time actually played, not time the tablet sat on the table.</li><li>Turkish and English, with spoken guidance, so children who can&#x27;t read yet can play.</li></ul>
+<img class="shot" src="../img/en/06-parent-overview.jpg" alt="Parent screen: today&#x27;s time and eye balance" loading="lazy" width="1100" height="670">
+</div>
+<div class="clin">
+<h2>For clinicians</h2>
+<p>In home-based training, adherence often decides the outcome. AquaVision is built to measure how much and how a child really plays.</p>
+<ul><li>Active playing time and session pattern</li><li>Validity checks: not moving, random tapping, someone else playing</li><li>Left/right eye balance, contrast and depth-threshold trends</li><li>PDF report, anonymous CSV export, participant code</li></ul>
+<a class="btn primary" href="clinicians.html">Open the one-page summary</a>
+<img class="shot" src="../img/en/07-clinician.jpg" alt="Clinician screen: training plan and data quality" loading="lazy" width="1100" height="989">
+</div>
+</div></section>
+
+<section id="privacy"><div class="wrap privacy">
+<div>
+<h2>Data stays on the device</h2>
+<p>AquaVision never sends your child&#x27;s data anywhere. If you want to share it with a doctor, you pick the file and you send it.</p>
+<p><a href="privacy.html">Read the full privacy policy</a></p>
+</div>
+<dl class="facts"><div><dt>No account</dt><dd>No sign-up, e-mail or password.</dd></div><div><dt>Encrypted</dt><dd>The database is encrypted; its key is in the device&#x27;s secure storage.</dd></div><div><dt>No tracking</dt><dd>No ads, analytics or third-party trackers.</dd></div><div><dt>You delete</dt><dd>Delete one child or all data whenever you like.</dd></div></dl>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<h2>Let&#x27;s work together</h2>
+<p>Are you a paediatric ophthalmologist or orthoptist? We&#x27;d like you to try the app and hear what you think. We are looking for a clinical partner for an ethics-approved usability study.</p>
+<p><a class="btn primary" href="mailto:kilic-berke@hotmail.com">kilic-berke@hotmail.com</a></p>
+</div></section>
+
+</main>
+<footer><div class="wrap"><span>AquaVision is a research and development project. It is not a medical device and does not diagnose.</span><span><a href="references.html">References</a>&ensp;<a href="privacy.html">Privacy</a>&ensp;© 2026 AquaVision</span></div></footer>
+</body>
+</html>

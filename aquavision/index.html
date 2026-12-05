@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AquaVision: çocuklar için görme egzersizi oyunu</title>
+<meta name="description" content="Göz tembelliği olan çocuklar için kırmızı-mavi gözlükle oynanan, verileri cihazda tutan görme egzersizi oyunu.">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="img/logo.svg" alt="">AquaVision</a>
+<nav aria-label="Nasıl çalışır"><a href="index.html#how" class="hide-sm">Nasıl çalışır</a><a href="klinisyenler.html" class="">Klinisyenler</a><a href="kaynaklar.html" class="hide-sm">Kaynakça</a><a href="gizlilik.html" class="hide-sm">Gizlilik</a><a href="en/index.html" class="" lang="en">English</a></nav>
+</div></header>
+<main id="main">
+
+<div class="hero"><div class="wrap">
+<div>
+<h1 class="ana" aria-label="İki göz, tek oyun."><span class="l" aria-hidden="true">İki göz, tek oyun.</span><span class="r" aria-hidden="true">İki göz, tek oyun.</span></h1>
+<p class="lede">AquaVision, göz tembelliği (ambliyopi) olan çocuklar için kırmızı-mavi gözlükle oynanan bir görme egzersizi oyunudur. Her göz ekranın kendi katmanını görür; çocuk oynarken iki gözü birlikte kullanır.</p>
+<p class="status">Geliştirme aşamasında. Tıbbi cihaz değildir; göz doktorunuzun önerilerinin yerini tutmaz.</p>
+<div class="actions">
+<a class="btn primary" href="klinisyenler.html">Klinisyenler için özet</a>
+<a class="btn ghost" href="#how">Nasıl çalıştığını gör</a>
+</div>
+</div>
+<figure class="tablet"><img src="img/tr/00-world-map.jpg" alt="Okyanus haritası: çocuk bir ada seçer, Finn ne yapacağını söyler." width="827" height="1200">
+<figcaption>Okyanus haritası: çocuk bir ada seçer, Finn ne yapacağını söyler.</figcaption></figure>
+</div></div>
+
+<section id="how"><div class="wrap">
+<h2>Nasıl çalışır</h2>
+<p class="intro">Uygulama tablet ya da telefonda, karton bir kırmızı-mavi gözlükle çalışır. İnternet ya da hesap gerekmez.</p>
+<ol class="steps"><li><h3>Gözlüğü tak</h3><p>Her oturum kısa bir kontrolle başlar: gözlük ters takılmışsa ya da bir göz kapalıysa uygulama bunu fark eder.</p></li><li><h3>Her göz kendi resmini görür</h3><p>Oyunun önemli parçası zayıf göze gider. Güçlü göz daha soluk bir resim görür, böylece iki göz de işe katılır.</p></li><li><h3>Kontrast adım adım dengelenir</h3><p>Çocuk ilerledikçe güçlü gözün resmi belirginleşir. İsterseniz doktorunuz bu ayarı sabitleyebilir.</p></li><li><h3>Sonuçları birlikte görürsünüz</h3><p>Ebeveyn ekranı gerçek oyun süresini ve gelişimi sade bir dille gösterir; doktor için ayrıntılı rapor vardır.</p></li></ol>
+</div></section>
+
+<section id="eyes" class="eyes-sec"><div class="wrap eyes" data-view="both">
+<div>
+<h2>Her göz ne görür?</h2>
+<p>Kırmızı camın ardındaki göz yalnızca kırmızı balıkları, mavi camın ardındaki göz yalnızca turkuaz balığı görür. Gri çerçeve iki göze de görünür ve iki görüntünün birleşmesine yardım eder. Oyunu oynayabilmek için iki gözün de işe katılması gerekir.</p>
+<div class="seg" role="group" aria-label="Her göz ne görür?">
+<button type="button" data-v="both" aria-pressed="true">İki göz birden</button>
+<button type="button" data-v="red" aria-pressed="false"><i class="dot red"></i>Kırmızı camın ardından</button>
+<button type="button" data-v="cyan" aria-pressed="false"><i class="dot cyan"></i>Mavi camın ardından</button>
+</div>
+<p class="note">Ekrandaki benzetimdir; gerçek gözlükle görüntü daha koyu olabilir.</p>
+</div>
+<figure class="eyeview"><img src="img/tr/eyes.png" alt="Balık Kaçışı oyunundan bir an: kırmızı ve turkuaz balıklar" width="900" height="900"></figure>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+<filter id="lens-red" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0"/></filter>
+<filter id="lens-cyan" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 1 0"/></filter>
+</svg>
+<script>
+document.querySelectorAll('.eyes .seg button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var root = b.closest('.eyes');
+    root.dataset.view = b.dataset.v;
+    root.querySelectorAll('.seg button').forEach(function (o) { o.setAttribute('aria-pressed', o === b); });
+  });
+});
+</script>
+</div></section>
+
+<section id="games"><div class="wrap">
+<h2>Dört kısa oyun</h2>
+<p class="intro">Her oyun birkaç dakika sürer ve çocuğun seviyesine göre zorlaşır. Günlük süre hedefi dolunca Finn mola verdirir.</p>
+<div class="games"><figure><img src="img/tr/02-fish-escape.jpg" alt="Balık Kaçışı" loading="lazy" width="900" height="900"><figcaption><h3>Balık Kaçışı</h3><p>Aç balıklardan kaç, incileri topla. Hareketli nesneleri iki gözle takip etmek.</p></figcaption></figure><figure><img src="img/tr/03-star-catcher.jpg" alt="Yıldız Avcısı" loading="lazy" width="900" height="900"><figcaption><h3>Yıldız Avcısı</h3><p>Düşen yıldızları yakala. El-göz koordinasyonu ve küçük ayrıntılar.</p></figcaption></figure><figure><img src="img/tr/04-depth-finder.jpg" alt="Derinlik Bulucu" loading="lazy" width="900" height="900"><figcaption><h3>Derinlik Bulucu</h3><p>Öne çıkan şekli bul. Üç boyutlu derinlik görüşü.</p></figcaption></figure><figure><img src="img/tr/05-cinema.jpg" alt="Sinema" loading="lazy" width="900" height="900"><figcaption><h3>Sinema</h3><p>Gözlükle kısa film izle; deniz yıldızı görünce dokun.</p></figcaption></figure></div>
+</div></section>
+
+<section><div class="wrap split">
+<div>
+<h2>Ebeveynler için</h2>
+<ul><li>Reklam, satın alma ve hesap yok.</li><li>Ebeveyn alanı bir kilitle korunur; çocuk ayarlara ulaşamaz.</li><li>Günlük hedef ve molalar sizin elinizde.</li><li>Uygulama, gerçekten oynanan süreyi sayar; telefon masada dururken geçen zamanı değil.</li><li>Türkçe ve İngilizce, sesli yönlendirmeyle; okuma bilmeyen çocuklar da kullanabilir.</li></ul>
+<img class="shot" src="img/tr/06-parent-overview.jpg" alt="Ebeveyn ekranı: bugünkü süre ve göz dengesi" loading="lazy" width="1100" height="670">
+</div>
+<div class="clin">
+<h2>Klinisyenler için</h2>
+<p>Ev egzersizlerinde sonucu belirleyen çoğu zaman uyumdur. AquaVision, çocuğun ne kadar ve nasıl oynadığını ölçmek için tasarlandı.</p>
+<ul><li>Aktif oyun süresi ve oturum düzeni</li><li>Geçerlilik kontrolleri: hareketsizlik, rastgele dokunma, başka birinin oynaması</li><li>Sağ/sol göz dengesi, kontrast ve derinlik eşiği eğilimleri</li><li>PDF rapor, anonim CSV dışa aktarma, katılımcı kodu</li></ul>
+<a class="btn primary" href="klinisyenler.html">Tek sayfalık özeti aç</a>
+<img class="shot" src="img/tr/07-clinician.jpg" alt="Klinisyen ekranı: egzersiz planı ve veri kalitesi" loading="lazy" width="1100" height="989">
+</div>
+</div></section>
+
+<section id="privacy"><div class="wrap privacy">
+<div>
+<h2>Veriler cihazda kalır</h2>
+<p>AquaVision çocuğunuzun verilerini hiçbir yere göndermez. Bir doktorla paylaşmak isterseniz dosyayı siz seçer, siz gönderirsiniz.</p>
+<p><a href="gizlilik.html">Gizlilik politikasının tamamı</a></p>
+</div>
+<dl class="facts"><div><dt>Hesap yok</dt><dd>Kayıt, e-posta ya da şifre istenmez.</dd></div><div><dt>Şifreli</dt><dd>Veritabanı şifrelidir; anahtar cihazın güvenli deposundadır.</dd></div><div><dt>İzleme yok</dt><dd>Reklam, analiz ya da üçüncü taraf takip aracı kullanılmaz.</dd></div><div><dt>Siz silersiniz</dt><dd>Tek bir çocuğu ya da tüm verileri istediğiniz an silebilirsiniz.</dd></div></dl>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<h2>Birlikte çalışalım</h2>
+<p>Çocuk göz hekimi ya da ortoptist misiniz? Uygulamayı denemenizi ve görüşünüzü duymak isteriz. Etik kurul onaylı bir kullanılabilirlik çalışması için klinik ortak arıyoruz.</p>
+<p><a class="btn primary" href="mailto:kilic-berke@hotmail.com">kilic-berke@hotmail.com</a></p>
+</div></section>
+
+</main>
+<footer><div class="wrap"><span>AquaVision bir araştırma ve geliştirme projesidir. Tıbbi cihaz değildir ve tanı koymaz.</span><span><a href="kaynaklar.html">Kaynakça</a>&ensp;<a href="gizlilik.html">Gizlilik</a>&ensp;© 2026 AquaVision</span></div></footer>
+</body>
+</html>
