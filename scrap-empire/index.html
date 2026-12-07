@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="tr" data-lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Scrap Empire</title>
+<meta name="description" content="Scrap Empire: hurdadan imparatorluk kuran boşta-tıklama fabrika oyunu. iPhone için.">
+<meta name="theme-color" content="#1A1D24">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<style>
+:root{--bg:#1A1D24;--sf:#232731;--ol:#30353f;--tx:#F5F6FA;--tx2:#A4ABBD;--or:#F39C12;--gd:#FFD166;--gr:#2ECC71}
+*{box-sizing:border-box}
+html{color-scheme:dark}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+html[data-lang=tr] [lang=en],html[data-lang=en] [lang=tr]{display:none}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{display:flex;align-items:center;gap:16px;padding:16px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;color:var(--tx);text-decoration:none;letter-spacing:.02em}
+.brand img{width:32px;height:32px;border-radius:8px}
+nav .sp{flex:1}
+nav a.l{color:var(--tx2);text-decoration:none;font-weight:700;font-size:14px}
+nav a.l:hover{color:var(--tx)}
+.lang button{background:none;border:1px solid var(--ol);color:var(--tx2);font-weight:800;font-size:12px;padding:4px 8px;border-radius:6px;cursor:pointer}
+html[data-lang=tr] .lang [data-set-lang=tr],html[data-lang=en] .lang [data-set-lang=en]{background:var(--or);border-color:var(--or);color:var(--bg)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding:48px 0 64px}
+.hero h1{font-size:clamp(36px,6vw,60px);line-height:1.05;margin:0 0 16px;font-weight:900}
+.hero h1 em{font-style:normal;color:var(--gd)}
+.hero p{color:var(--tx2);font-size:18px;margin:0 0 28px;max-width:34em}
+.hero .logo{width:100%;max-width:340px;justify-self:center;filter:drop-shadow(0 20px 40px rgba(243,156,18,.25))}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--or);color:var(--bg);font-weight:900;padding:14px 22px;border-radius:12px;text-decoration:none}
+.cta small{display:block;font-weight:700;font-size:12px;opacity:.75}
+.note{margin-top:12px;color:var(--tx2);font-size:13px}
+h2{font-size:28px;margin:0 0 24px;font-weight:900}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-bottom:64px}
+.card{background:var(--sf);border:1px solid var(--ol);border-radius:16px;padding:20px}
+.card .ic{font-size:28px}
+.card h3{margin:8px 0 6px;font-size:17px}
+.card p{margin:0;color:var(--tx2);font-size:14px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0 0 64px;display:grid;gap:12px}
+.steps li{counter-increment:s;background:var(--sf);border-left:4px solid var(--gr);border-radius:10px;padding:14px 16px 14px 56px;position:relative;color:var(--tx2)}
+.steps li b{color:var(--tx)}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:12px;width:28px;height:28px;border-radius:50%;background:var(--gr);color:var(--bg);font-weight:900;display:grid;place-items:center}
+.faq details{background:var(--sf);border:1px solid var(--ol);border-radius:12px;padding:14px 16px;margin-bottom:10px}
+.faq summary{font-weight:800;cursor:pointer}
+.faq p{color:var(--tx2);margin:10px 0 0}
+a{color:var(--gd)}
+footer{border-top:1px solid var(--ol);margin-top:64px;padding:24px 0 40px;color:var(--tx2);font-size:14px;display:flex;gap:16px;flex-wrap:wrap}
+footer a{color:var(--tx2)}
+@media (max-width:720px){.hero{grid-template-columns:1fr;text-align:center;padding-top:24px}.hero p{margin-left:auto;margin-right:auto}.hero .logo{max-width:220px;order:-1}nav a.l{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="brand" href="./"><img src="assets/icon.png" alt="">Scrap Empire</a>
+  <span class="sp"></span>
+  <a class="l" href="#nasil"><span lang="tr">Nasıl oynanır</span><span lang="en">How to play</span></a>
+  <a class="l" href="#sss"><span lang="tr">Destek</span><span lang="en">Support</span></a>
+  <a class="l" href="privacy.html"><span lang="tr">Gizlilik</span><span lang="en">Privacy</span></a>
+  <div class="lang"><button type="button" data-set-lang="tr">TR</button> <button type="button" data-set-lang="en">EN</button></div>
+</nav>
+
+<section class="hero">
+  <div>
+    <h1 lang="tr">Hurdadan <em>imparatorluğa</em>.</h1>
+    <h1 lang="en">From scrap to <em>empire</em>.</h1>
+    <p lang="tr">Küçük bir hurdalıkla başla. Makineleri büyüt, üretim hatları kur, kamyonları ve gemileri yönet. Tesisini sat, Ar-Ge yap, yeni pazarlara aç.</p>
+    <p lang="en">Start with a small scrapyard. Upgrade machines, build production lines, run trucks and ships. Sell your plant, fund R&amp;D and open new markets.</p>
+    <span class="cta"><span><span lang="tr">Yakında App Store'da</span><span lang="en">Coming soon to the App Store</span><small>iPhone</small></span></span>
+    <div class="note"><span lang="tr">Şu an TestFlight'ta test ediliyor.</span><span lang="en">Currently in TestFlight testing.</span></div>
+  </div>
+  <img class="logo" src="assets/logo.png" alt="Scrap Empire">
+</section>
+
+<h2><span lang="tr">Neler var?</span><span lang="en">What's inside</span></h2>
+<div class="grid">
+  <div class="card"><div class="ic">🏭</div><h3><span lang="tr">Üretim hatları</span><span lang="en">Production lines</span></h3><p lang="tr">Hurdayı preste blok yap, çelik hattında bobine, kâğıt hattında rulolara dönüştür.</p><p lang="en">Press scrap into blocks, roll steel coils, turn paper into rolls.</p></div>
+  <div class="card"><div class="ic">🚚</div><h3><span lang="tr">Lojistik</span><span lang="en">Logistics</span></h3><p lang="tr">Kamyonlar yerel pazara taşır, liman gemileri dünyaya ihracat yapar, anlaşmalar sabit gelir getirir.</p><p lang="en">Trucks sell locally, ships export worldwide, contracts pay steady rewards.</p></div>
+  <div class="card"><div class="ic">⚡</div><h3><span lang="tr">Vardiya ve enerji</span><span lang="en">Shifts and power</span></h3><p lang="tr">İşçi vardiyalarını planla, elektrik kesintilerinde jeneratörünün mazotunu takip et.</p><p lang="en">Plan worker shifts and keep the generator fueled through power cuts.</p></div>
+  <div class="card"><div class="ic">🧪</div><h3><span lang="tr">Ar-Ge</span><span lang="en">R&amp;D</span></h3><p lang="tr">Tesisini satınca kazandığın yeşil tokenlerle makine tavanını yükselt, yeni ülkelere aç.</p><p lang="en">Sell your plant for green tokens, raise machine caps, unlock new countries.</p></div>
+  <div class="card"><div class="ic">🌍</div><h3><span lang="tr">8 tesis, çok ülke</span><span lang="en">8 plants, many countries</span></h3><p lang="tr">Her tesis daha büyük ve daha zor. Her pazarın kendi fiyatları var.</p><p lang="en">Each plant is bigger and harder. Every market has its own prices.</p></div>
+  <div class="card"><div class="ic">🌙</div><h3><span lang="tr">Sen yokken de çalışır</span><span lang="en">Works while you're away</span></h3><p lang="tr">Fabrika sen yokken de üretir. Döndüğünde kazancını topla.</p><p lang="en">The factory keeps producing offline. Collect when you return.</p></div>
+</div>
+
+<h2 id="nasil"><span lang="tr">Nasıl oynanır</span><span lang="en">How to play</span></h2>
+<ol class="steps">
+  <li lang="tr"><b>Makineleri yükselt.</b> Pres, kırıcı ve konveyör hızlandıkça daha çok blok çıkar.</li>
+  <li lang="en"><b>Upgrade machines.</b> Faster presses, shredders and conveyors make more blocks.</li>
+  <li lang="tr"><b>Malını sat.</b> Kamyon, liman ya da anlaşmalarla. Satış raporu neyin nereye gittiğini gösterir.</li>
+  <li lang="en"><b>Sell your goods.</b> By truck, port or contract. The sales report shows where everything goes.</li>
+  <li lang="tr"><b>Tavana gelince tesisi sat.</b> Yeşil token kazan, Ar-Ge'de harca, bir sonraki tesise daha güçlü başla.</li>
+  <li lang="en"><b>Sell the plant at the cap.</b> Earn green tokens, spend them on R&amp;D, start the next plant stronger.</li>
+</ol>
+
+<section class="faq" id="sss">
+<h2><span lang="tr">Destek ve sık sorulanlar</span><span lang="en">Support &amp; FAQ</span></h2>
+<details><summary><span lang="tr">İlerlemem nerede saklanıyor?</span><span lang="en">Where is my progress saved?</span></summary><p lang="tr">Sadece telefonunda. Hesap yok. Uygulamayı silersen ilerleme de silinir.</p><p lang="en">Only on your phone. There is no account. Deleting the app deletes your progress.</p></details>
+<details><summary><span lang="tr">Reklamlar zorunlu mu?</span><span lang="en">Are ads required?</span></summary><p lang="tr">Hayır. Reklamlar sadece sen isteyince açılır: 2x gelir ya da çevrimdışı kazancı ikiye katlamak için.</p><p lang="en">No. Ads only play when you choose: for 2x income or to double offline earnings.</p></details>
+<details><summary><span lang="tr">Kişiselleştirilmiş reklamları nasıl kapatırım?</span><span lang="en">How do I turn off personalized ads?</span></summary><p lang="tr">iPhone Ayarlar › Gizlilik ve Güvenlik › İzleme bölümünden Scrap Empire'ı kapat.</p><p lang="en">iPhone Settings › Privacy &amp; Security › Tracking, turn off Scrap Empire.</p></details>
+<details><summary><span lang="tr">Baştan başlamak istiyorum.</span><span lang="en">I want to start over.</span></summary><p lang="tr">Ana menüdeki Ayarlar'dan ilerlemeyi sıfırlayabilirsin.</p><p lang="en">Reset your progress from Settings in the main menu.</p></details>
+<p><span lang="tr">Başka bir sorun mu var? Yaz:</span><span lang="en">Something else? Write to us:</span> <a href="mailto:kilic-berke@hotmail.com">kilic-berke@hotmail.com</a></p>
+</section>
+
+<footer>
+  <span>© 2026 Scrap Empire</span>
+  <a href="privacy.html"><span lang="tr">Gizlilik Politikası</span><span lang="en">Privacy Policy</span></a>
+  <a href="mailto:kilic-berke@hotmail.com"><span lang="tr">İletişim</span><span lang="en">Contact</span></a>
+</footer>
+</div>
+<script>
+(function(){var h=document.documentElement,s=localStorage.getItem('se-lang')||((navigator.language||'').toLowerCase().indexOf('tr')===0?'tr':'en');h.dataset.lang=s;h.lang=s;
+document.querySelectorAll('[data-set-lang]').forEach(function(b){b.onclick=function(){var l=b.dataset.setLang;h.dataset.lang=l;h.lang=l;localStorage.setItem('se-lang',l)}})})();
+</script>
+</body>
+</html>
